@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ============================================================
+     EDITAR: título, descripción y nombre de marca en todo el archivo.
+     Buscá "EDITAR" para encontrar cada punto de personalización.
+     ============================================================ -->
+<title>Casa Tueste — Café de especialidad</title>
+<meta name="description" content="Café de especialidad, repostería casera y un lugar tranquilo para quedarte. Abierto todos los días.">
+<meta name="theme-color" content="#f4efe6">
+
+<!-- EDITAR: Open Graph para previews en redes/WhatsApp -->
+<meta property="og:title" content="Casa Tueste — Café de especialidad">
+<meta property="og:description" content="Café de especialidad, repostería casera y un lugar tranquilo para quedarte.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@300;400;500;600;700&display=swap">
+
+<link rel="stylesheet" href="styles.css?v=20260625">
+
+<!-- EDITAR: favicon — reemplazar por el logo real del cliente -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b85c3a' stroke-width='2'%3E%3Cpath d='M3 9h15v3a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6V9Z'/%3E%3Cpath d='M18 10h1.5a2.5 2.5 0 0 1 0 5H18'/%3E%3Cpath d='M7 3c0 1-1 1-1 2s1 1 1 2'/%3E%3Cpath d='M12 3c0 1-1 1-1 2s1 1 1 2'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<!-- Cursor personalizado (se ignora solo en mobile/touch) -->
+<div class="cursor" data-cursor-root aria-hidden="true">
+  <span class="cursor-dot"></span>
+  <span class="cursor-ring"></span>
+</div>
+
+<!-- ============================================================
+     NAV — EDITAR: nombre de marca y enlaces si cambian las secciones
+     ============================================================ -->
+<header class="nav" data-nav>
+  <div class="container nav-inner">
+    <a href="#inicio" class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 9h15v3a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6V9Z"/>
+        <path d="M18 10h1.5a2.5 2.5 0 0 1 0 5H18"/>
+        <path d="M7 3c0 1-1 1-1 2s1 1 1 2"/>
+        <path d="M12 3c0 1-1 1-1 2s1 1 1 2"/>
+      </svg>
+      <span><!-- EDITAR: nombre del café -->Casa Tueste</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a class="nav-link" href="#nosotros">Nosotros</a>
+      <a class="nav-link" href="#menu">Menú</a>
+      <a class="nav-link" href="#galeria">Galería</a>
+      <a class="nav-link" href="#horarios">Horarios</a>
+      <a class="nav-link" href="#contacto">Contacto</a>
+    </nav>
+
+    <a class="btn btn-primary nav-cta" href="#horarios">Cómo llegar</a>
+
+    <button class="nav-burger" data-nav-open aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-mobile">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menú mobile fullscreen -->
+<nav class="nav-mobile" id="nav-mobile" data-nav-mobile aria-label="Navegación mobile">
+  <button class="nav-mobile-close" data-nav-close aria-label="Cerrar menú">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+  <a href="#inicio">Inicio</a>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#menu">Menú</a>
+  <a href="#galeria">Galería</a>
+  <a href="#horarios">Horarios</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<main id="main">
+
+  <!-- ============================================================
+       HERO — EDITAR: foto de fondo, título, subtítulo, datos rápidos
+       ============================================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero-media">
+      <div class="media has-grain" data-slot="hero">
+        <img src="assets/img/hero.webp" alt="Interior cálido de Casa Tueste con barra de madera y luz natural" loading="eager" fetchpriority="high">
+      </div>
+    </div>
+    <div class="hero-tint" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <p class="kicker" data-hero-anim style="animation-delay:.05s">Café de barrio · Desde 2018</p>
+      <h1 class="hero-title" data-hero-anim style="animation-delay:.15s">
+        Un buen café<br><em>cambia la mañana.</em>
+      </h1>
+      <p class="hero-sub" data-hero-anim style="animation-delay:.28s">
+        Granos de especialidad, repostería casera y un lugar tranquilo para quedarte el tiempo que quieras.
+      </p>
+      <div class="hero-actions" data-hero-anim style="animation-delay:.4s">
+        <a class="btn btn-primary" href="#menu">Ver el menú</a>
+        <a class="btn btn-ghost" href="#horarios">Cómo llegar</a>
+      </div>
+      <div class="hero-meta" data-hero-anim style="animation-delay:.52s">
+        <div class="hero-meta-item"><strong>100%</strong><span>Café de especialidad</span></div>
+        <div class="hero-meta-item"><strong>7&nbsp;días</strong><span>Abierto a la semana</span></div>
+        <div class="hero-meta-item"><strong>Wifi</strong><span>Gratis para clientes</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NOSOTROS / MANIFIESTO — EDITAR: historia real del café
+       ============================================================ -->
+  <section class="manifesto" id="nosotros">
+    <div class="container manifesto-grid">
+      <p class="manifesto-num" data-reveal>01</p>
+      <div class="manifesto-text">
+        <p data-reveal>
+          Creemos que un buen café no se toma rápido: se acompaña con tiempo, con una mesa de madera
+          y con alguien que te conoce por tu nombre.
+        </p>
+        <!-- EDITAR: reemplazar por la historia real — cuándo abrió, quién lo lleva, qué lo hace distinto -->
+        <p data-reveal>
+          Casa Tueste abrió sus puertas en 2018 con una idea simple: tostar pocos kilos por semana,
+          conocer el origen de cada grano y tratar a cada cliente como si fuera un vecino de toda la vida.
+          Hoy seguimos siendo un equipo chico, atendiendo la barra todos los días.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track" data-marquee>
+      <span>Café de especialidad</span>
+      <span>Medialunas recién horneadas</span>
+      <span>Tostados al momento</span>
+      <span>Brunch de fin de semana</span>
+      <span>Para llevar</span>
+      <span>Wifi gratis</span>
+      <span>Repostería casera</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MENÚ — EDITAR: platos, precios y fotos reales de cada uno
+       ============================================================ -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">La carta</p>
+        <h2>Lo que más pedimos</h2>
+        <p>Una selección corta. La carta completa está en el local y cambia con la temporada.</p>
+      </div>
+
+      <div class="bento">
+        <article class="menu-card" data-tilt>
+          <div class="media" data-slot="menu-1">
+            <img src="assets/img/cafe-especialidad.webp" alt="Café con arte latte servido en mesa de madera">
+          </div>
+          <div class="menu-card-tint" aria-hidden="true"></div>
+          <span class="menu-card-price">$3.200</span>
+          <div class="menu-card-body">
+            <h3 data-scramble>Café de especialidad</h3>
+            <p>Granos de origen único, tostado en pequeños lotes cada semana.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-tilt>
+          <div class="media" data-slot="menu-2">
+            <img src="assets/img/medialunas.webp" alt="Medialunas de manteca recién horneadas en bandeja de madera">
+          </div>
+          <div class="menu-card-tint" aria-hidden="true"></div>
+          <span class="menu-card-price">$1.800</span>
+          <div class="menu-card-body">
+            <h3 data-scramble>Medialunas de manteca</h3>
+            <p>Recién horneadas todas las mañanas.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-tilt>
+          <div class="media" data-slot="menu-3">
+            <img src="assets/img/tostado.webp" alt="Tostado de jamón y queso cortado por la mitad">
+          </div>
+          <div class="menu-card-tint" aria-hidden="true"></div>
+          <span class="menu-card-price">$4.200</span>
+          <div class="menu-card-body">
+            <h3 data-scramble>Tostado jamón y queso</h3>
+            <p>Pan de masa madre, jamón natural y queso provolone.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-tilt>
+          <div class="media" data-slot="menu-4">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3c4 2 7 5 7 9a7 7 0 1 1-14 0c0-4 3-7 7-9Z"/></svg></div>
+            <span class="media-label">Foto: tarta de manzana</span>
+          </div>
+          <div class="menu-card-tint" aria-hidden="true"></div>
+          <span class="menu-card-price">$3.500</span>
+          <div class="menu-card-body">
+            <h3 data-scramble>Tarta de manzana casera</h3>
+            <p>Con canela y nueces, receta de toda la vida.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-tilt>
+          <div class="media" data-slot="menu-5">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9h15v3a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6V9Z"/><path d="M18 10h1.5a2.5 2.5 0 0 1 0 5H18"/></svg></div>
+            <span class="media-label">Foto: capuccino</span>
+          </div>
+          <div class="menu-card-tint" aria-hidden="true"></div>
+          <span class="menu-card-price">$3.400</span>
+          <div class="menu-card-body">
+            <h3 data-scramble>Capuccino con almendras</h3>
+            <p>Con leche de almendras, suave y aromático.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-tilt>
+          <div class="media" data-slot="menu-6">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></div>
+            <span class="media-label">Foto: brunch de fin de semana</span>
+          </div>
+          <div class="menu-card-tint" aria-hidden="true"></div>
+          <span class="menu-card-price">$6.800</span>
+          <div class="menu-card-body">
+            <h3 data-scramble>Brunch de fin de semana</h3>
+            <p>Huevos, palta, pan casero y fruta de estación.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="menu-foot">¿Querés ver la carta completa? Pedila en la barra o escribinos.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALERÍA — EDITAR: fotos reales del local, mínimo 5-6
+       ============================================================ -->
+  <section class="gallery-section" id="galeria">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">El lugar</p>
+        <h2>Así es Casa Tueste</h2>
+      </div>
+
+      <div class="gallery-strip" data-gallery>
+        <div class="gallery-item">
+          <div class="media media--4-5" data-slot="galeria-1">
+            <img src="assets/img/galeria-fachada.webp" alt="Fachada de Casa Tueste con toldo y mesas afuera">
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="media media--4-5" data-slot="galeria-2">
+            <img src="assets/img/galeria-barra.webp" alt="Barra de café con máquina espresso y repostería">
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="media media--4-5" data-slot="galeria-3">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 14h18"/><path d="M9 4v10"/></svg></div>
+            <span class="media-label">Foto: mesas junto a la ventana</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="media media--4-5" data-slot="galeria-4">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3c4 2 7 5 7 9a7 7 0 1 1-14 0c0-4 3-7 7-9Z"/></svg></div>
+            <span class="media-label">Foto: vitrina de repostería</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="media media--4-5" data-slot="galeria-5">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 19V7a2 2 0 0 1 2-2h5l2 2h5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/></svg></div>
+            <span class="media-label">Foto: rincón de lectura</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="media media--4-5" data-slot="galeria-6">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 21V11l7-7 7 7v10"/><path d="M9 21v-6h6v6"/></svg></div>
+            <span class="media-label">Foto: vereda o patio</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-controls">
+        <button data-gallery-prev aria-label="Anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button data-gallery-next aria-label="Siguiente">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIOS — EDITAR: opiniones reales de clientes (con permiso)
+       ============================================================ -->
+  <section class="testi-section" id="opiniones">
+    <div class="container testi-grid">
+      <div>
+        <p class="kicker">Lo que dicen</p>
+        <h2 style="margin-top:.9rem; font-size:clamp(2rem,4vw,2.8rem);">Clientes de todos los días</h2>
+      </div>
+
+      <div>
+        <div class="testi-track" data-testi-track>
+          <blockquote class="testi-slide is-active" data-testi>
+            <p class="testi-quote">"Vengo todos los sábados desde hace dos años. El café es excelente y siempre hay un lugar tranquilo para sentarme a leer."</p>
+            <footer class="testi-author">
+              <div class="media media--1-1" data-slot="testi-1"><div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6"/></svg></div></div>
+              <div><p class="testi-author-name">Marina L.</p><p class="testi-author-role">Clienta habitual</p></div>
+            </footer>
+          </blockquote>
+          <blockquote class="testi-slide" data-testi>
+            <p class="testi-quote">"El mejor tostado de jamón y queso del pueblo, sin exagerar. Y te tratan como si fueras de la familia."</p>
+            <footer class="testi-author">
+              <div class="media media--1-1" data-slot="testi-2"><div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6"/></svg></div></div>
+              <div><p class="testi-author-name">Tomás R.</p><p class="testi-author-role">Cliente</p></div>
+            </footer>
+          </blockquote>
+          <blockquote class="testi-slide" data-testi>
+            <p class="testi-quote">"Trabajo varias horas desde una de sus mesas casi todas las semanas. Buen wifi, buena luz y mejor café."</p>
+            <footer class="testi-author">
+              <div class="media media--1-1" data-slot="testi-3"><div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6"/></svg></div></div>
+              <div><p class="testi-author-name">Julia P.</p><p class="testi-author-role">Clienta</p></div>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="testi-dots" data-testi-dots></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HORARIOS + UBICACIÓN — EDITAR: dirección, horarios y mapa reales
+       ============================================================ -->
+  <section class="info-section" id="horarios">
+    <div class="container info-grid">
+      <div data-reveal>
+        <p class="kicker">Horarios</p>
+        <h2 style="margin-top:.9rem; font-size:clamp(2rem,4vw,2.8rem);">Te esperamos</h2>
+        <div class="hours-list">
+          <div class="hours-row"><span>Lunes a viernes</span><span>8:00 – 20:00</span></div>
+          <div class="hours-row"><span>Sábados</span><span>9:00 – 21:00</span></div>
+          <div class="hours-row"><span>Domingos</span><span>9:00 – 14:00</span></div>
+        </div>
+        <div class="info-address">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg>
+          <!-- EDITAR: dirección real -->
+          <p>Calle Principal 123, Los Cardales<br>Buenos Aires, Argentina</p>
+        </div>
+      </div>
+
+      <div data-reveal>
+        <!-- EDITAR: reemplazar por un iframe real de Google Maps con la dirección del cliente -->
+        <div class="media media--4-5" data-slot="mapa">
+          <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 6L3 8v12l6-2 6 2 6-2V6l-6 2-6-2Z"/><path d="M9 6v12M15 8v12"/></svg></div>
+          <span class="media-label">Mapa: insertar iframe de Google Maps con la dirección real</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA FINAL — EDITAR: contacto real (mailto / whatsapp)
+       ============================================================ -->
+  <section class="cta-section container" id="contacto">
+    <p class="kicker" style="color:var(--bg);">Reservas y consultas</p>
+    <h2 style="margin-top:.9rem;">¿Charlamos sobre tu próxima visita?</h2>
+    <p>Escribinos para reservar una mesa grande, encargar una torta o cualquier otra consulta.</p>
+    <div class="cta-actions">
+      <!-- EDITAR: mail y whatsapp reales -->
+      <a class="btn btn-light" href="mailto:hola@casatueste.com.ar">Escribir por mail</a>
+      <a class="btn btn-ghost" style="color:var(--bg); border-color:rgba(244,239,230,.3);" href="https://wa.me/5491100000000" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER — EDITAR: redes sociales reales
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9h15v3a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6V9Z"/><path d="M18 10h1.5a2.5 2.5 0 0 1 0 5H18"/></svg>
+          <span>Casa Tueste</span>
+        </a>
+        <p>Café de especialidad y repostería casera en el corazón del pueblo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#menu">Menú</a>
+        <a href="#galeria">Galería</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visitar</h4>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer-col">
+        <h4>Seguinos</h4>
+        <div class="footer-social">
+          <!-- EDITAR: enlaces reales a redes -->
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+          <a href="https://wa.me/5491100000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21l1.4-4.2A8 8 0 1 1 8.2 19.6 8 8 0 0 1 3 21Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></a>
+          <a href="mailto:hola@casatueste.com.ar" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> Casa Tueste. Todos los derechos reservados.</p>
+      <!-- EDITAR/opcional: tu crédito como desarrollador, ej. "Sitio por [tu marca]" -->
+      <p>Plantilla por <a href="#">tu estudio</a></p>
+    </div>
+  </div>
+</footer>
+
+<script defer src="main.js?v=20260625"></script>
+</body>
+</html>
