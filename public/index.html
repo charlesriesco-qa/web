@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charles — Diseño y desarrollo web</title>
+<meta name="description" content="Plantillas por rubro y casos reales. Sitios livianos, sin frameworks, listos para mostrar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css?v=20260626">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <!-- EDITAR: tu nombre / marca -->
+    <a href="#" class="brand">Charles<em>.</em></a>
+    <nav aria-label="Navegación">
+      <a href="#rubros">Plantillas</a>
+      <a href="#casos">Casos reales</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero container">
+    <p class="kicker">Diseño y desarrollo web</p>
+    <h1>Sitios livianos, hechos a medida, listos para mostrar en el momento.</h1>
+    <p>
+      Esta página reúne plantillas de muestra por rubro y los proyectos reales que ya están
+      online. Sin frameworks pesados, sin tiempos de carga eternos — solo lo que cada negocio
+      necesita para verse bien en internet.
+    </p>
+  </section>
+
+  <!-- ============================================================
+       RUBROS — EDITAR: agregá una card por cada plantilla nueva
+       que armes. Mientras no exista, dejala con la clase "is-soon".
+       ============================================================ -->
+  <section class="section container" id="rubros">
+    <div class="section-head">
+      <p class="kicker">Plantillas por rubro</p>
+      <h2>Elegí un rubro para ver cómo se vería tu negocio online</h2>
+      <p>Cada plantilla usa datos de ejemplo — se reemplazan por los reales antes de entregar.</p>
+    </div>
+
+    <div class="grid">
+      <a class="rubro-card" href="cafeteria/">
+        <span class="tag">Disponible</span>
+        <h3>Cafeterías</h3>
+        <p>Café de especialidad, repostería casera, ambiente cálido.</p>
+        <span class="arrow">Ver plantilla →</span>
+      </a>
+
+      <!-- EDITAR: descomentar y completar cuando armes la siguiente plantilla -->
+      <div class="rubro-card is-soon">
+        <span class="tag">Próximamente</span>
+        <h3>Restaurantes</h3>
+        <p>Carta, eventos y reservas para locales gastronómicos más grandes.</p>
+        <span class="arrow">—</span>
+      </div>
+
+      <div class="rubro-card is-soon">
+        <span class="tag">Próximamente</span>
+        <h3>Servicios profesionales</h3>
+        <p>Estudios, consultorios y oficios que necesitan presencia online simple.</p>
+        <span class="arrow">—</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CASOS REALES — EDITAR: completá con las URLs reales una vez
+       que estén confirmadas (Cecilia, Tudor 2001, tu propio sitio).
+       ============================================================ -->
+  <section class="section container" id="casos">
+    <div class="section-head">
+      <p class="kicker">Casos reales</p>
+      <h2>Proyectos ya online</h2>
+      <p>A diferencia de las plantillas, estos son sitios entregados a clientes reales.</p>
+    </div>
+
+    <div class="caso-list">
+      <!-- EDITAR: reemplazar href="#" por el dominio real de cada proyecto -->
+      <a class="caso-row" href="#">
+        <div class="info">
+          <h3>Cecilia Gauna</h3>
+          <p>Sitio profesional para cantautora argentina — discografía, prensa y agenda.</p>
+        </div>
+        <span class="go">Ver sitio →</span>
+      </a>
+      <a class="caso-row" href="#">
+        <div class="info">
+          <h3>Tudor 2001</h3>
+          <p>Restaurante y salón de eventos en Los Cardales, Buenos Aires.</p>
+        </div>
+        <span class="go">Ver sitio →</span>
+      </a>
+      <a class="caso-row" href="#">
+        <div class="info">
+          <h3>Tu propio estudio</h3>
+          <p>Presentación de tu trabajo como desarrollador freelance.</p>
+        </div>
+        <span class="go">Ver sitio →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contacto">
+  <div class="container">
+    <p>© <span id="year">2026</span> Charles. Hecho sin frameworks, a propósito.</p>
+    <!-- EDITAR: tu mail/whatsapp real -->
+    <p><a href="mailto:hola@tudominio.com">hola@tudominio.com</a></p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
