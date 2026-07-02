@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ============================================================
+     EDITAR: título y descripción para SEO / WhatsApp / redes
+     ============================================================ -->
+<title>La Dispensa — Alimentos gourmet y productos selectos</title>
+<meta name="description" content="Fiambres artesanales, quesos de origen, productos orgánicos y todo lo que buscás en una sola dietética. Calidad sin compromiso.">
+<meta name="theme-color" content="#0f1510">
+<meta property="og:title" content="La Dispensa — Alimentos gourmet">
+<meta property="og:description" content="Fiambres artesanales, quesos de origen y productos orgánicos seleccionados.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css?v=20260627">
+
+<!-- EDITAR: favicon — reemplazar por logo real del cliente -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c8a44a' stroke-width='1.8'%3E%3Cpath d='M3 6h18M3 12h18M3 18h18'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<div class="cursor" data-cursor-root aria-hidden="true">
+  <span class="cursor-dot"></span>
+  <span class="cursor-ring"></span>
+</div>
+
+<!-- ============================================================
+     NAV — EDITAR: nombre de marca y secciones
+     ============================================================ -->
+<header class="nav" data-nav>
+  <div class="container nav-inner">
+    <a href="#inicio" class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M12 3a9 9 0 0 0 0 18A9 9 0 0 0 12 3Z"/>
+        <path d="M8 12h8M12 8v8"/>
+        <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/>
+      </svg>
+      <!-- EDITAR: nombre del negocio -->
+      <span class="brand-name">La Dispensa</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a class="nav-link" href="#seleccion">Selección</a>
+      <a class="nav-link" href="#origen">Origen</a>
+      <a class="nav-link" href="#galeria">Galería</a>
+      <a class="nav-link" href="#horarios">Horarios</a>
+      <a class="nav-link" href="#contacto">Contacto</a>
+    </nav>
+
+    <a class="btn btn-primary nav-cta" href="#contacto">Hacer pedido</a>
+
+    <button class="nav-burger" data-nav-open aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-mobile">
+      <div class="nav-burger-lines" aria-hidden="true"><span></span><span></span></div>
+    </button>
+  </div>
+</header>
+
+<nav class="nav-mobile" id="nav-mobile" data-nav-mobile aria-label="Navegación mobile">
+  <button class="nav-mobile-close" data-nav-close aria-label="Cerrar menú">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+  <a class="nav-mobile-link" href="#seleccion">Selección</a>
+  <a class="nav-mobile-link" href="#origen">Origen</a>
+  <a class="nav-mobile-link" href="#galeria">Galería</a>
+  <a class="nav-mobile-link" href="#horarios">Horarios</a>
+  <a class="nav-mobile-link" href="#contacto">Contacto</a>
+</nav>
+
+<main id="main">
+
+  <!-- ============================================================
+       HERO — EDITAR: foto de fondo, título, bajada, estadísticas
+       ============================================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero-media">
+      <!-- EDITAR: reemplazar <div class="media has-grain"> por:
+           <div class="media has-grain"><img src="assets/img/hero.webp" alt="..." loading="eager" fetchpriority="high"></div> -->
+      <div class="media has-grain" data-slot="hero">
+        <div class="media-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </div>
+        <span class="media-label">Foto hero: mostrador lleno de productos, fiambres, quesos, luz lateral</span>
+      </div>
+    </div>
+    <div class="hero-tint" aria-hidden="true"></div>
+    <div class="hero-mesh" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-eyebrow" data-hero-in style="animation-delay:.05s">
+        <div class="hero-dot" aria-hidden="true"></div>
+        <!-- EDITAR: rubro y ciudad reales -->
+        <span class="hero-location">Dietética &amp; fiambrería · Los Cardales</span>
+      </div>
+      <!-- EDITAR: titular real del negocio -->
+      <h1 class="hero-title" data-hero-in style="animation-delay:.18s">
+        Lo mejor de<br>cada <em>origen.</em>
+      </h1>
+      <p class="hero-sub" data-hero-in style="animation-delay:.32s">
+        Fiambres artesanales, quesos de campo, semillas, legumbres y todo lo que necesitás para comer bien de verdad.
+      </p>
+      <div class="hero-actions" data-hero-in style="animation-delay:.45s">
+        <a class="btn btn-primary" href="#seleccion">Ver selección</a>
+        <a class="btn btn-ghost" href="#horarios">Visitarnos</a>
+      </div>
+      <!-- EDITAR: números reales del negocio -->
+      <div class="hero-stats" data-hero-in style="animation-delay:.58s">
+        <div class="hero-stat">
+          <strong data-countup="12">12</strong>
+          <span>Años abiertos</span>
+        </div>
+        <div class="hero-stat">
+          <strong data-countup="300">300+</strong>
+          <span>Productos en stock</span>
+        </div>
+        <div class="hero-stat">
+          <strong data-countup="40">40+</strong>
+          <span>Productores locales</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee — EDITAR: categorías reales del negocio -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track" data-marquee>
+      <span class="marquee-item">Quesos artesanales<span class="marquee-sep"></span></span>
+      <span class="marquee-item">Fiambres de campo<span class="marquee-sep"></span></span>
+      <span class="marquee-item">Semillas &amp; granos<span class="marquee-sep"></span></span>
+      <span class="marquee-item">Conservas gourmet<span class="marquee-sep"></span></span>
+      <span class="marquee-item">Aceites de oliva<span class="marquee-sep"></span></span>
+      <span class="marquee-item">Vinos naturales<span class="marquee-sep"></span></span>
+      <span class="marquee-item">Miel orgánica<span class="marquee-sep"></span></span>
+      <span class="marquee-item">Productos veganos<span class="marquee-sep"></span></span>
+      <span class="marquee-item">Sin TACC<span class="marquee-sep"></span></span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       SELECCIÓN — EDITAR: productos, precios, descripciones y fotos
+       ============================================================ -->
+  <section class="selection-section" id="seleccion">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="kicker">Selección</p>
+        <h2>Lo que más pedimos</h2>
+        <p>Una muestra de lo que encontrás en el local. El stock completo cambia cada semana según la temporada.</p>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Producto 1 — GRANDE, span 7 cols en desktop -->
+        <article class="prod-card" data-tilt>
+          <div class="media has-grain" data-slot="prod-1">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M8 12s1.5 3 4 3 4-3 4-3"/><path d="M9 9h.01M15 9h.01"/></svg></div>
+            <span class="media-label">Foto: tabla de quesos artesanales en madera oscura</span>
+          </div>
+          <div class="prod-card-tint" aria-hidden="true"></div>
+          <span class="prod-card-price">desde $4.800/kg</span>
+          <div class="prod-card-body">
+            <p class="prod-card-origin">Tandil · Entre Ríos</p>
+            <h3 data-scramble>Quesos artesanales de campo</h3>
+            <p>Semiduro, blandos, con pimienta, ahumados y de cabra. Según el día.</p>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="prod-card" data-tilt>
+          <div class="media has-grain" data-slot="prod-2">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3c3 0 8 4 8 9a8 8 0 0 1-16 0c0-5 5-9 8-9Z"/></svg></div>
+            <span class="media-label">Foto: corte de fiambre sobre madera con hierbas</span>
+          </div>
+          <div class="prod-card-tint" aria-hidden="true"></div>
+          <span class="prod-card-price">$5.200/kg</span>
+          <div class="prod-card-body">
+            <p class="prod-card-origin">Buenos Aires</p>
+            <h3 data-scramble>Bondiola curada artesanal</h3>
+            <p>Madurada mínimo 90 días, sin aditivos.</p>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="prod-card" data-tilt>
+          <div class="media has-grain" data-slot="prod-3">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 8h16M4 16h16"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg></div>
+            <span class="media-label">Foto: frascos de conservas artesanales en estante</span>
+          </div>
+          <div class="prod-card-tint" aria-hidden="true"></div>
+          <span class="prod-card-price">$2.400/u</span>
+          <div class="prod-card-body">
+            <p class="prod-card-origin">Córdoba</p>
+            <h3 data-scramble>Conservas artesanales</h3>
+            <p>Tomates, berenjenas, pimientos y chimichurri en aceite.</p>
+          </div>
+        </article>
+
+        <!-- Producto 4 -->
+        <article class="prod-card" data-tilt>
+          <div class="media has-grain" data-slot="prod-4">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 3v18M18 3v18M3 12h18"/></svg></div>
+            <span class="media-label">Foto: semillas y legumbres en cajones de madera</span>
+          </div>
+          <div class="prod-card-tint" aria-hidden="true"></div>
+          <span class="prod-card-price">desde $1.200/kg</span>
+          <div class="prod-card-body">
+            <p class="prod-card-origin">Diversas provincias</p>
+            <h3 data-scramble>Semillas &amp; legumbres</h3>
+            <p>A granel, orgánicas certificadas.</p>
+          </div>
+        </article>
+
+        <!-- Producto 5 -->
+        <article class="prod-card" data-tilt>
+          <div class="media has-grain" data-slot="prod-5">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><ellipse cx="12" cy="17" rx="8" ry="4"/><path d="M4 17V7l8-4 8 4v10"/></svg></div>
+            <span class="media-label">Foto: botella de aceite de oliva con luz trasera</span>
+          </div>
+          <div class="prod-card-tint" aria-hidden="true"></div>
+          <span class="prod-card-price">$6.800/500ml</span>
+          <div class="prod-card-body">
+            <p class="prod-card-origin">Mendoza · San Juan</p>
+            <h3 data-scramble>Aceite de oliva extra virgen</h3>
+            <p>Primera prensada en frío, cosecha propia.</p>
+          </div>
+        </article>
+
+        <!-- Producto 6 -->
+        <article class="prod-card" data-tilt>
+          <div class="media has-grain" data-slot="prod-6">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2C8 2 5 6 5 10c0 5.5 7 12 7 12s7-6.5 7-12c0-4-3-8-7-8Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <span class="media-label">Foto: tarro de miel con panal y flores silvestres</span>
+          </div>
+          <div class="prod-card-tint" aria-hidden="true"></div>
+          <span class="prod-card-price">$3.500/500g</span>
+          <div class="prod-card-body">
+            <p class="prod-card-origin">La Pampa</p>
+            <h3 data-scramble>Miel pura de monte</h3>
+            <p>Sin filtrar, sin calentar. Directo del productor.</p>
+          </div>
+        </article>
+
+      </div><!-- / products-grid -->
+
+      <p style="margin-top:2.2rem; color:var(--cream-3); font-size:.9rem; text-align:center;">
+        Stock completo disponible en el local. Pedidos especiales por WhatsApp.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ORIGEN — EDITAR: historia real del negocio
+       ============================================================ -->
+  <section class="origen-section" id="origen">
+    <div class="container origen-grid">
+      <div>
+        <p class="origen-num" data-reveal aria-hidden="true">02</p>
+        <div data-reveal>
+          <p class="kicker">Por qué lo hacemos</p>
+          <h2>Cada producto tiene nombre y apellido.</h2>
+          <p>
+            No trabajamos con distribuidoras masivas. Cada proveedor es un productor real al que visitamos,
+            probamos su trabajo y, si nos convence, sumamos a la Dispensa.
+          </p>
+          <!-- EDITAR: contar la historia real del negocio -->
+          <p>
+            La Dispensa abrió en 2012 con una idea sencilla: que en el pueblo hubiera un lugar donde conseguir
+            lo mismo que en las mejores dietéticas y fiambrerias de Buenos Aires, pero sin tener que viajar.
+            Hoy tenemos más de 40 productores en nuestro directorio y seguimos eligiendo uno por uno.
+          </p>
+          <a class="btn btn-ghost" href="#contacto" style="margin-top:1.8rem; display:inline-flex;">Hablar con nosotros</a>
+        </div>
+      </div>
+      <div class="origen-media" data-reveal>
+        <!-- EDITAR: foto de la historia / productor / campo -->
+        <div class="media media--2-3 has-grain" data-slot="origen">
+          <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z"/><path d="M9 22V12h6v10"/></svg></div>
+          <span class="media-label">Foto: productor en su campo / granja / bodega — plano amplio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALERÍA — EDITAR: fotos del local, productos, ambiente
+       ============================================================ -->
+  <section class="galeria-section" id="galeria">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="kicker">El local</p>
+        <h2>Así es La Dispensa</h2>
+      </div>
+
+      <div class="galeria-strip" data-gallery>
+        <div class="galeria-item">
+          <div class="media media--4-5 has-grain" data-slot="galeria-1">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+            <span class="media-label">Foto: fachada o frente del local</span>
+          </div>
+          <p class="galeria-caption">La entrada</p>
+        </div>
+        <div class="galeria-item">
+          <div class="media media--4-5 has-grain" data-slot="galeria-2">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 6h18M3 12h18M3 18h18"/></svg></div>
+            <span class="media-label">Foto: góndola de productos gourmet</span>
+          </div>
+          <p class="galeria-caption">Góndola principal</p>
+        </div>
+        <div class="galeria-item">
+          <div class="media media--4-5 has-grain" data-slot="galeria-3">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="2" y="7" width="20" height="14" rx="1.5"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div>
+            <span class="media-label">Foto: mostrador de fiambres y quesos</span>
+          </div>
+          <p class="galeria-caption">Mostrador</p>
+        </div>
+        <div class="galeria-item">
+          <div class="media media--4-5 has-grain" data-slot="galeria-4">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 8h16M4 16h16"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg></div>
+            <span class="media-label">Foto: estante de conservas y aceites</span>
+          </div>
+          <p class="galeria-caption">Conservas</p>
+        </div>
+        <div class="galeria-item">
+          <div class="media media--4-5 has-grain" data-slot="galeria-5">
+            <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 6h18M3 12h18M3 18h18"/></svg></div>
+            <span class="media-label">Foto: granel — semillas, legumbres en envases</span>
+          </div>
+          <p class="galeria-caption">Sección a granel</p>
+        </div>
+      </div>
+
+      <div class="galeria-controls">
+        <button data-gallery-prev aria-label="Anterior">
+          <svg width="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button data-gallery-next aria-label="Siguiente">
+          <svg width="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIOS — EDITAR: reemplazar con opiniones reales (con permiso del cliente)
+       ============================================================ -->
+  <section class="testi-section">
+    <div class="container testi-grid">
+      <div class="testi-label" data-reveal>
+        <p class="kicker">Lo que dicen</p>
+        <h2>Clientes que vuelven.</h2>
+        <p style="margin-top:.9rem; color:var(--cream-2);">Más de 12 años atendiendo al mismo barrio.</p>
+      </div>
+      <div>
+        <div class="testi-wrap" data-testi-track>
+          <blockquote class="testi-slide is-active" data-testi>
+            <p class="testi-quote">"La única dietética donde encuentro bondiola artesanal de verdad. El queso de campo es una cosa de otro mundo."</p>
+            <footer class="testi-author">
+              <div class="testi-avatar" data-slot="testi-1"></div>
+              <div><p class="testi-name">Sofía A.</p><p class="testi-role">Clienta habitual</p></div>
+            </footer>
+          </blockquote>
+          <blockquote class="testi-slide" data-testi>
+            <p class="testi-quote">"Vine a comprar aceite de oliva y terminé con una bolsa llena de cosas que no conocía. Todo riquísimo."</p>
+            <footer class="testi-author">
+              <div class="testi-avatar" data-slot="testi-2"></div>
+              <div><p class="testi-name">Marcos P.</p><p class="testi-role">Cliente</p></div>
+            </footer>
+          </blockquote>
+          <blockquote class="testi-slide" data-testi>
+            <p class="testi-quote">"Los pedidos por WhatsApp son un lujo. Llego al pueblo el fin de semana y ya me tienen todo preparado."</p>
+            <footer class="testi-author">
+              <div class="testi-avatar" data-slot="testi-3"></div>
+              <div><p class="testi-name">Valentina R.</p><p class="testi-role">Clienta</p></div>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="testi-dots" data-testi-dots></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HORARIOS — EDITAR: horarios reales y dirección del negocio
+       ============================================================ -->
+  <section class="info-section" id="horarios">
+    <div class="container info-grid">
+      <div data-reveal>
+        <p class="kicker">Horarios</p>
+        <h2 style="font-size:clamp(1.8rem,3.6vw,2.6rem); margin-top:.8rem;">Cuando necesitás, estamos.</h2>
+        <div class="info-hours-list">
+          <div class="info-row"><span>Lunes a viernes</span><span>9:00 – 19:30</span></div>
+          <div class="info-row"><span>Sábados</span><span>9:00 – 14:00</span></div>
+          <div class="info-row"><span>Domingos</span><span>Cerrado</span></div>
+        </div>
+        <div class="info-address">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg>
+          <!-- EDITAR: dirección real -->
+          <p>Calle Principal 456, Los Cardales<br>Buenos Aires, Argentina</p>
+        </div>
+      </div>
+      <div data-reveal>
+        <!-- EDITAR: reemplazar por iframe de Google Maps con la dirección real -->
+        <div class="media media--4-5" data-slot="mapa">
+          <div class="media-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M9 6L3 8v12l6-2 6 2 6-2V6l-6 2-6-2Z"/><path d="M9 6v12M15 8v12"/></svg></div>
+          <span class="media-label">Insertar iframe de Google Maps con la dirección real</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA — EDITAR: mail y WhatsApp reales
+       ============================================================ -->
+  <section class="cta-section" id="contacto">
+    <p class="kicker" style="justify-content:center">Pedidos &amp; consultas</p>
+    <h2 style="margin-top:.9rem;">¿Necesitás algo puntual<br>o querés armar una tabla?</h2>
+    <p>Escribinos con lo que buscás y preparamos todo para cuando llegues.</p>
+    <div class="cta-actions">
+      <!-- EDITAR: mail y WhatsApp reales del cliente -->
+      <a class="btn btn-primary" href="https://wa.me/5491100000000" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-ghost" href="mailto:hola@ladispensa.com.ar">Escribir por mail</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER — EDITAR: redes sociales y datos reales
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand" style="margin-bottom:.9rem; display:inline-flex;">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3a9 9 0 0 0 0 18A9 9 0 0 0 12 3Z"/><path d="M8 12h8M12 8v8"/><circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/></svg>
+          <span class="brand-name">La Dispensa</span>
+        </a>
+        <p>Alimentos gourmet seleccionados uno por uno. Los Cardales, Buenos Aires.</p>
+      </div>
+      <div class="footer-col">
+        <h4>El local</h4>
+        <a href="#seleccion">Selección</a>
+        <a href="#origen">Nuestra historia</a>
+        <a href="#galeria">Galería</a>
+      </div>
+      <div class="footer-col">
+        <h4>Visitar</h4>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto">Pedidos</a>
+      </div>
+      <div class="footer-col">
+        <h4>Seguinos</h4>
+        <div class="footer-social">
+          <!-- EDITAR: links reales a redes -->
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </a>
+          <a href="https://wa.me/5491100000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21l1.4-4.2A8 8 0 1 1 8.2 19.6 8 8 0 0 1 3 21Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg>
+          </a>
+          <a href="mailto:hola@ladispensa.com.ar" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> La Dispensa. Todos los derechos reservados.</p>
+      <!-- EDITAR opcional: tu crédito como desarrollador -->
+      <p>Sitio por <a href="#">tu estudio</a></p>
+    </div>
+  </div>
+</footer>
+
+<script defer src="main.js?v=20260627"></script>
+</body>
+</html>
